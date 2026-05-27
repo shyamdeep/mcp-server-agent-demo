@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local environment files
+.env
+.python-version
+
+# Lockfiles
+uv.lock
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+.vscode/
